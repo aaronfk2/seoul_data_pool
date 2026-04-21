@@ -1,0 +1,3177 @@
+[
+  {
+    "district_code": "11110",
+    "name": "종로구",
+    "resident_population": 149608,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 201039.46,
+        "lift": 1.344
+      },
+      {
+        "hour": 1,
+        "avg_population": 199361.38,
+        "lift": 1.333
+      },
+      {
+        "hour": 2,
+        "avg_population": 198433.65,
+        "lift": 1.326
+      },
+      {
+        "hour": 3,
+        "avg_population": 197990.57,
+        "lift": 1.323
+      },
+      {
+        "hour": 4,
+        "avg_population": 199845.97,
+        "lift": 1.336
+      },
+      {
+        "hour": 5,
+        "avg_population": 203283.92,
+        "lift": 1.359
+      },
+      {
+        "hour": 6,
+        "avg_population": 216261.37,
+        "lift": 1.446
+      },
+      {
+        "hour": 7,
+        "avg_population": 251615.46,
+        "lift": 1.682
+      },
+      {
+        "hour": 8,
+        "avg_population": 303686.1,
+        "lift": 2.03
+      },
+      {
+        "hour": 9,
+        "avg_population": 337722.56,
+        "lift": 2.257
+      },
+      {
+        "hour": 10,
+        "avg_population": 359352.1,
+        "lift": 2.402
+      },
+      {
+        "hour": 11,
+        "avg_population": 384559.01,
+        "lift": 2.57
+      },
+      {
+        "hour": 12,
+        "avg_population": 393738.86,
+        "lift": 2.632
+      },
+      {
+        "hour": 13,
+        "avg_population": 396994.18,
+        "lift": 2.654
+      },
+      {
+        "hour": 14,
+        "avg_population": 396429.2,
+        "lift": 2.65
+      },
+      {
+        "hour": 15,
+        "avg_population": 386903.77,
+        "lift": 2.586
+      },
+      {
+        "hour": 16,
+        "avg_population": 370344.79,
+        "lift": 2.475
+      },
+      {
+        "hour": 17,
+        "avg_population": 348553.61,
+        "lift": 2.33
+      },
+      {
+        "hour": 18,
+        "avg_population": 314331.48,
+        "lift": 2.101
+      },
+      {
+        "hour": 19,
+        "avg_population": 286855.95,
+        "lift": 1.917
+      },
+      {
+        "hour": 20,
+        "avg_population": 266602.45,
+        "lift": 1.782
+      },
+      {
+        "hour": 21,
+        "avg_population": 244440.64,
+        "lift": 1.634
+      },
+      {
+        "hour": 22,
+        "avg_population": 223528.07,
+        "lift": 1.494
+      },
+      {
+        "hour": 23,
+        "avg_population": 207511.68,
+        "lift": 1.387
+      }
+    ]
+  },
+  {
+    "district_code": "11140",
+    "name": "중구",
+    "resident_population": 131214,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 169985.76,
+        "lift": 1.295
+      },
+      {
+        "hour": 1,
+        "avg_population": 167339.25,
+        "lift": 1.275
+      },
+      {
+        "hour": 2,
+        "avg_population": 165386.43,
+        "lift": 1.26
+      },
+      {
+        "hour": 3,
+        "avg_population": 163950.07,
+        "lift": 1.249
+      },
+      {
+        "hour": 4,
+        "avg_population": 163542.62,
+        "lift": 1.246
+      },
+      {
+        "hour": 5,
+        "avg_population": 166402.02,
+        "lift": 1.268
+      },
+      {
+        "hour": 6,
+        "avg_population": 183668.88,
+        "lift": 1.4
+      },
+      {
+        "hour": 7,
+        "avg_population": 235856.13,
+        "lift": 1.797
+      },
+      {
+        "hour": 8,
+        "avg_population": 331398.93,
+        "lift": 2.526
+      },
+      {
+        "hour": 9,
+        "avg_population": 380668.18,
+        "lift": 2.901
+      },
+      {
+        "hour": 10,
+        "avg_population": 405879.5,
+        "lift": 3.093
+      },
+      {
+        "hour": 11,
+        "avg_population": 425254.92,
+        "lift": 3.241
+      },
+      {
+        "hour": 12,
+        "avg_population": 436451.18,
+        "lift": 3.326
+      },
+      {
+        "hour": 13,
+        "avg_population": 441901.49,
+        "lift": 3.368
+      },
+      {
+        "hour": 14,
+        "avg_population": 436703.49,
+        "lift": 3.328
+      },
+      {
+        "hour": 15,
+        "avg_population": 425459.85,
+        "lift": 3.242
+      },
+      {
+        "hour": 16,
+        "avg_population": 406640.21,
+        "lift": 3.099
+      },
+      {
+        "hour": 17,
+        "avg_population": 374192.6,
+        "lift": 2.852
+      },
+      {
+        "hour": 18,
+        "avg_population": 312885.68,
+        "lift": 2.385
+      },
+      {
+        "hour": 19,
+        "avg_population": 271271.53,
+        "lift": 2.067
+      },
+      {
+        "hour": 20,
+        "avg_population": 243447.88,
+        "lift": 1.855
+      },
+      {
+        "hour": 21,
+        "avg_population": 218741.93,
+        "lift": 1.667
+      },
+      {
+        "hour": 22,
+        "avg_population": 197346.14,
+        "lift": 1.504
+      },
+      {
+        "hour": 23,
+        "avg_population": 175710.89,
+        "lift": 1.339
+      }
+    ]
+  },
+  {
+    "district_code": "11170",
+    "name": "용산구",
+    "resident_population": 217194,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 241017.79,
+        "lift": 1.11
+      },
+      {
+        "hour": 1,
+        "avg_population": 239842.3,
+        "lift": 1.104
+      },
+      {
+        "hour": 2,
+        "avg_population": 239508.1,
+        "lift": 1.103
+      },
+      {
+        "hour": 3,
+        "avg_population": 239516.36,
+        "lift": 1.103
+      },
+      {
+        "hour": 4,
+        "avg_population": 240927.69,
+        "lift": 1.109
+      },
+      {
+        "hour": 5,
+        "avg_population": 245524.25,
+        "lift": 1.13
+      },
+      {
+        "hour": 6,
+        "avg_population": 255935.98,
+        "lift": 1.178
+      },
+      {
+        "hour": 7,
+        "avg_population": 273146.31,
+        "lift": 1.258
+      },
+      {
+        "hour": 8,
+        "avg_population": 284431.86,
+        "lift": 1.31
+      },
+      {
+        "hour": 9,
+        "avg_population": 291972.07,
+        "lift": 1.344
+      },
+      {
+        "hour": 10,
+        "avg_population": 294658.09,
+        "lift": 1.357
+      },
+      {
+        "hour": 11,
+        "avg_population": 300103.97,
+        "lift": 1.382
+      },
+      {
+        "hour": 12,
+        "avg_population": 302969.53,
+        "lift": 1.395
+      },
+      {
+        "hour": 13,
+        "avg_population": 305060.78,
+        "lift": 1.405
+      },
+      {
+        "hour": 14,
+        "avg_population": 304268.25,
+        "lift": 1.401
+      },
+      {
+        "hour": 15,
+        "avg_population": 305052.71,
+        "lift": 1.405
+      },
+      {
+        "hour": 16,
+        "avg_population": 303092.97,
+        "lift": 1.395
+      },
+      {
+        "hour": 17,
+        "avg_population": 299652.4,
+        "lift": 1.38
+      },
+      {
+        "hour": 18,
+        "avg_population": 289348.58,
+        "lift": 1.332
+      },
+      {
+        "hour": 19,
+        "avg_population": 277819.18,
+        "lift": 1.279
+      },
+      {
+        "hour": 20,
+        "avg_population": 269883.81,
+        "lift": 1.243
+      },
+      {
+        "hour": 21,
+        "avg_population": 261798.5,
+        "lift": 1.205
+      },
+      {
+        "hour": 22,
+        "avg_population": 253754.41,
+        "lift": 1.168
+      },
+      {
+        "hour": 23,
+        "avg_population": 244452.26,
+        "lift": 1.126
+      }
+    ]
+  },
+  {
+    "district_code": "11200",
+    "name": "성동구",
+    "resident_population": 281289,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 319828.79,
+        "lift": 1.137
+      },
+      {
+        "hour": 1,
+        "avg_population": 319798.03,
+        "lift": 1.137
+      },
+      {
+        "hour": 2,
+        "avg_population": 320348.64,
+        "lift": 1.139
+      },
+      {
+        "hour": 3,
+        "avg_population": 321231.63,
+        "lift": 1.142
+      },
+      {
+        "hour": 4,
+        "avg_population": 322731.42,
+        "lift": 1.147
+      },
+      {
+        "hour": 5,
+        "avg_population": 326156.8,
+        "lift": 1.16
+      },
+      {
+        "hour": 6,
+        "avg_population": 331007.14,
+        "lift": 1.177
+      },
+      {
+        "hour": 7,
+        "avg_population": 338646.14,
+        "lift": 1.204
+      },
+      {
+        "hour": 8,
+        "avg_population": 348892.56,
+        "lift": 1.24
+      },
+      {
+        "hour": 9,
+        "avg_population": 353895.8,
+        "lift": 1.258
+      },
+      {
+        "hour": 10,
+        "avg_population": 355994.4,
+        "lift": 1.266
+      },
+      {
+        "hour": 11,
+        "avg_population": 354697.11,
+        "lift": 1.261
+      },
+      {
+        "hour": 12,
+        "avg_population": 358322.84,
+        "lift": 1.274
+      },
+      {
+        "hour": 13,
+        "avg_population": 360336.72,
+        "lift": 1.281
+      },
+      {
+        "hour": 14,
+        "avg_population": 361614.31,
+        "lift": 1.286
+      },
+      {
+        "hour": 15,
+        "avg_population": 362958.71,
+        "lift": 1.29
+      },
+      {
+        "hour": 16,
+        "avg_population": 363335.95,
+        "lift": 1.292
+      },
+      {
+        "hour": 17,
+        "avg_population": 361230.77,
+        "lift": 1.284
+      },
+      {
+        "hour": 18,
+        "avg_population": 353172.36,
+        "lift": 1.256
+      },
+      {
+        "hour": 19,
+        "avg_population": 340193.07,
+        "lift": 1.209
+      },
+      {
+        "hour": 20,
+        "avg_population": 334163.0,
+        "lift": 1.188
+      },
+      {
+        "hour": 21,
+        "avg_population": 330119.55,
+        "lift": 1.174
+      },
+      {
+        "hour": 22,
+        "avg_population": 327138.65,
+        "lift": 1.163
+      },
+      {
+        "hour": 23,
+        "avg_population": 321166.08,
+        "lift": 1.142
+      }
+    ]
+  },
+  {
+    "district_code": "11215",
+    "name": "광진구",
+    "resident_population": 348652,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 364199.95,
+        "lift": 1.045
+      },
+      {
+        "hour": 1,
+        "avg_population": 364634.48,
+        "lift": 1.046
+      },
+      {
+        "hour": 2,
+        "avg_population": 365283.26,
+        "lift": 1.048
+      },
+      {
+        "hour": 3,
+        "avg_population": 365865.45,
+        "lift": 1.049
+      },
+      {
+        "hour": 4,
+        "avg_population": 366207.58,
+        "lift": 1.05
+      },
+      {
+        "hour": 5,
+        "avg_population": 366498.24,
+        "lift": 1.051
+      },
+      {
+        "hour": 6,
+        "avg_population": 365119.14,
+        "lift": 1.047
+      },
+      {
+        "hour": 7,
+        "avg_population": 363430.0,
+        "lift": 1.042
+      },
+      {
+        "hour": 8,
+        "avg_population": 349570.71,
+        "lift": 1.003
+      },
+      {
+        "hour": 9,
+        "avg_population": 338885.7,
+        "lift": 0.972
+      },
+      {
+        "hour": 10,
+        "avg_population": 335924.24,
+        "lift": 0.963
+      },
+      {
+        "hour": 11,
+        "avg_population": 334139.35,
+        "lift": 0.958
+      },
+      {
+        "hour": 12,
+        "avg_population": 333553.62,
+        "lift": 0.957
+      },
+      {
+        "hour": 13,
+        "avg_population": 333897.21,
+        "lift": 0.958
+      },
+      {
+        "hour": 14,
+        "avg_population": 334800.08,
+        "lift": 0.96
+      },
+      {
+        "hour": 15,
+        "avg_population": 336640.53,
+        "lift": 0.966
+      },
+      {
+        "hour": 16,
+        "avg_population": 339403.93,
+        "lift": 0.973
+      },
+      {
+        "hour": 17,
+        "avg_population": 348138.66,
+        "lift": 0.999
+      },
+      {
+        "hour": 18,
+        "avg_population": 364661.0,
+        "lift": 1.046
+      },
+      {
+        "hour": 19,
+        "avg_population": 365992.99,
+        "lift": 1.05
+      },
+      {
+        "hour": 20,
+        "avg_population": 367225.34,
+        "lift": 1.053
+      },
+      {
+        "hour": 21,
+        "avg_population": 368550.67,
+        "lift": 1.057
+      },
+      {
+        "hour": 22,
+        "avg_population": 369092.35,
+        "lift": 1.059
+      },
+      {
+        "hour": 23,
+        "avg_population": 362472.7,
+        "lift": 1.04
+      }
+    ]
+  },
+  {
+    "district_code": "11230",
+    "name": "동대문구",
+    "resident_population": 358603,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 343779.77,
+        "lift": 0.959
+      },
+      {
+        "hour": 1,
+        "avg_population": 344823.43,
+        "lift": 0.962
+      },
+      {
+        "hour": 2,
+        "avg_population": 345613.15,
+        "lift": 0.964
+      },
+      {
+        "hour": 3,
+        "avg_population": 346386.13,
+        "lift": 0.966
+      },
+      {
+        "hour": 4,
+        "avg_population": 347768.31,
+        "lift": 0.97
+      },
+      {
+        "hour": 5,
+        "avg_population": 348573.29,
+        "lift": 0.972
+      },
+      {
+        "hour": 6,
+        "avg_population": 349347.44,
+        "lift": 0.974
+      },
+      {
+        "hour": 7,
+        "avg_population": 350224.83,
+        "lift": 0.977
+      },
+      {
+        "hour": 8,
+        "avg_population": 345639.85,
+        "lift": 0.964
+      },
+      {
+        "hour": 9,
+        "avg_population": 341287.17,
+        "lift": 0.952
+      },
+      {
+        "hour": 10,
+        "avg_population": 340607.6,
+        "lift": 0.95
+      },
+      {
+        "hour": 11,
+        "avg_population": 341559.35,
+        "lift": 0.952
+      },
+      {
+        "hour": 12,
+        "avg_population": 341019.95,
+        "lift": 0.951
+      },
+      {
+        "hour": 13,
+        "avg_population": 340183.69,
+        "lift": 0.949
+      },
+      {
+        "hour": 14,
+        "avg_population": 338789.69,
+        "lift": 0.945
+      },
+      {
+        "hour": 15,
+        "avg_population": 336797.54,
+        "lift": 0.939
+      },
+      {
+        "hour": 16,
+        "avg_population": 334245.07,
+        "lift": 0.932
+      },
+      {
+        "hour": 17,
+        "avg_population": 333140.91,
+        "lift": 0.929
+      },
+      {
+        "hour": 18,
+        "avg_population": 335198.94,
+        "lift": 0.935
+      },
+      {
+        "hour": 19,
+        "avg_population": 336249.52,
+        "lift": 0.938
+      },
+      {
+        "hour": 20,
+        "avg_population": 337094.24,
+        "lift": 0.94
+      },
+      {
+        "hour": 21,
+        "avg_population": 339968.24,
+        "lift": 0.948
+      },
+      {
+        "hour": 22,
+        "avg_population": 342856.28,
+        "lift": 0.956
+      },
+      {
+        "hour": 23,
+        "avg_population": 341993.19,
+        "lift": 0.954
+      }
+    ]
+  },
+  {
+    "district_code": "11260",
+    "name": "중랑구",
+    "resident_population": 385349,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 363404.27,
+        "lift": 0.943
+      },
+      {
+        "hour": 1,
+        "avg_population": 364532.61,
+        "lift": 0.946
+      },
+      {
+        "hour": 2,
+        "avg_population": 365444.08,
+        "lift": 0.948
+      },
+      {
+        "hour": 3,
+        "avg_population": 366150.52,
+        "lift": 0.95
+      },
+      {
+        "hour": 4,
+        "avg_population": 365463.91,
+        "lift": 0.948
+      },
+      {
+        "hour": 5,
+        "avg_population": 361940.45,
+        "lift": 0.939
+      },
+      {
+        "hour": 6,
+        "avg_population": 354759.69,
+        "lift": 0.921
+      },
+      {
+        "hour": 7,
+        "avg_population": 340179.64,
+        "lift": 0.883
+      },
+      {
+        "hour": 8,
+        "avg_population": 318145.44,
+        "lift": 0.826
+      },
+      {
+        "hour": 9,
+        "avg_population": 304335.49,
+        "lift": 0.79
+      },
+      {
+        "hour": 10,
+        "avg_population": 297667.38,
+        "lift": 0.772
+      },
+      {
+        "hour": 11,
+        "avg_population": 293408.23,
+        "lift": 0.761
+      },
+      {
+        "hour": 12,
+        "avg_population": 290753.17,
+        "lift": 0.755
+      },
+      {
+        "hour": 13,
+        "avg_population": 288268.46,
+        "lift": 0.748
+      },
+      {
+        "hour": 14,
+        "avg_population": 289222.57,
+        "lift": 0.751
+      },
+      {
+        "hour": 15,
+        "avg_population": 292716.46,
+        "lift": 0.76
+      },
+      {
+        "hour": 16,
+        "avg_population": 297201.02,
+        "lift": 0.771
+      },
+      {
+        "hour": 17,
+        "avg_population": 305695.34,
+        "lift": 0.793
+      },
+      {
+        "hour": 18,
+        "avg_population": 319880.23,
+        "lift": 0.83
+      },
+      {
+        "hour": 19,
+        "avg_population": 331710.25,
+        "lift": 0.861
+      },
+      {
+        "hour": 20,
+        "avg_population": 339762.84,
+        "lift": 0.882
+      },
+      {
+        "hour": 21,
+        "avg_population": 346302.67,
+        "lift": 0.899
+      },
+      {
+        "hour": 22,
+        "avg_population": 354207.46,
+        "lift": 0.919
+      },
+      {
+        "hour": 23,
+        "avg_population": 359612.61,
+        "lift": 0.933
+      }
+    ]
+  },
+  {
+    "district_code": "11290",
+    "name": "성북구",
+    "resident_population": 435037,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 435675.15,
+        "lift": 1.001
+      },
+      {
+        "hour": 1,
+        "avg_population": 436230.72,
+        "lift": 1.003
+      },
+      {
+        "hour": 2,
+        "avg_population": 437094.49,
+        "lift": 1.005
+      },
+      {
+        "hour": 3,
+        "avg_population": 437859.23,
+        "lift": 1.006
+      },
+      {
+        "hour": 4,
+        "avg_population": 438227.9,
+        "lift": 1.007
+      },
+      {
+        "hour": 5,
+        "avg_population": 437331.03,
+        "lift": 1.005
+      },
+      {
+        "hour": 6,
+        "avg_population": 432064.3,
+        "lift": 0.993
+      },
+      {
+        "hour": 7,
+        "avg_population": 419164.46,
+        "lift": 0.964
+      },
+      {
+        "hour": 8,
+        "avg_population": 398286.03,
+        "lift": 0.916
+      },
+      {
+        "hour": 9,
+        "avg_population": 386633.38,
+        "lift": 0.889
+      },
+      {
+        "hour": 10,
+        "avg_population": 382303.3,
+        "lift": 0.879
+      },
+      {
+        "hour": 11,
+        "avg_population": 379949.31,
+        "lift": 0.873
+      },
+      {
+        "hour": 12,
+        "avg_population": 377839.12,
+        "lift": 0.869
+      },
+      {
+        "hour": 13,
+        "avg_population": 376600.17,
+        "lift": 0.866
+      },
+      {
+        "hour": 14,
+        "avg_population": 378095.95,
+        "lift": 0.869
+      },
+      {
+        "hour": 15,
+        "avg_population": 380820.66,
+        "lift": 0.875
+      },
+      {
+        "hour": 16,
+        "avg_population": 384584.45,
+        "lift": 0.884
+      },
+      {
+        "hour": 17,
+        "avg_population": 390231.53,
+        "lift": 0.897
+      },
+      {
+        "hour": 18,
+        "avg_population": 401931.08,
+        "lift": 0.924
+      },
+      {
+        "hour": 19,
+        "avg_population": 410842.77,
+        "lift": 0.944
+      },
+      {
+        "hour": 20,
+        "avg_population": 417584.19,
+        "lift": 0.96
+      },
+      {
+        "hour": 21,
+        "avg_population": 424866.99,
+        "lift": 0.977
+      },
+      {
+        "hour": 22,
+        "avg_population": 431019.28,
+        "lift": 0.991
+      },
+      {
+        "hour": 23,
+        "avg_population": 431662.78,
+        "lift": 0.992
+      }
+    ]
+  },
+  {
+    "district_code": "11305",
+    "name": "강북구",
+    "resident_population": 289374,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 288101.52,
+        "lift": 0.996
+      },
+      {
+        "hour": 1,
+        "avg_population": 288871.2,
+        "lift": 0.998
+      },
+      {
+        "hour": 2,
+        "avg_population": 289550.73,
+        "lift": 1.001
+      },
+      {
+        "hour": 3,
+        "avg_population": 289933.91,
+        "lift": 1.002
+      },
+      {
+        "hour": 4,
+        "avg_population": 289097.51,
+        "lift": 0.999
+      },
+      {
+        "hour": 5,
+        "avg_population": 285922.1,
+        "lift": 0.988
+      },
+      {
+        "hour": 6,
+        "avg_population": 279462.87,
+        "lift": 0.966
+      },
+      {
+        "hour": 7,
+        "avg_population": 269315.58,
+        "lift": 0.931
+      },
+      {
+        "hour": 8,
+        "avg_population": 256545.7,
+        "lift": 0.887
+      },
+      {
+        "hour": 9,
+        "avg_population": 248460.1,
+        "lift": 0.859
+      },
+      {
+        "hour": 10,
+        "avg_population": 244404.09,
+        "lift": 0.845
+      },
+      {
+        "hour": 11,
+        "avg_population": 242393.74,
+        "lift": 0.838
+      },
+      {
+        "hour": 12,
+        "avg_population": 240807.98,
+        "lift": 0.832
+      },
+      {
+        "hour": 13,
+        "avg_population": 239342.72,
+        "lift": 0.827
+      },
+      {
+        "hour": 14,
+        "avg_population": 238805.31,
+        "lift": 0.825
+      },
+      {
+        "hour": 15,
+        "avg_population": 240407.14,
+        "lift": 0.831
+      },
+      {
+        "hour": 16,
+        "avg_population": 242980.21,
+        "lift": 0.84
+      },
+      {
+        "hour": 17,
+        "avg_population": 247661.2,
+        "lift": 0.856
+      },
+      {
+        "hour": 18,
+        "avg_population": 256476.47,
+        "lift": 0.886
+      },
+      {
+        "hour": 19,
+        "avg_population": 265440.39,
+        "lift": 0.917
+      },
+      {
+        "hour": 20,
+        "avg_population": 270640.54,
+        "lift": 0.935
+      },
+      {
+        "hour": 21,
+        "avg_population": 275789.1,
+        "lift": 0.953
+      },
+      {
+        "hour": 22,
+        "avg_population": 281538.24,
+        "lift": 0.973
+      },
+      {
+        "hour": 23,
+        "avg_population": 285533.64,
+        "lift": 0.987
+      }
+    ]
+  },
+  {
+    "district_code": "11320",
+    "name": "도봉구",
+    "resident_population": 306032,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 275188.29,
+        "lift": 0.899
+      },
+      {
+        "hour": 1,
+        "avg_population": 276132.71,
+        "lift": 0.902
+      },
+      {
+        "hour": 2,
+        "avg_population": 276865.44,
+        "lift": 0.905
+      },
+      {
+        "hour": 3,
+        "avg_population": 277434.24,
+        "lift": 0.907
+      },
+      {
+        "hour": 4,
+        "avg_population": 276518.6,
+        "lift": 0.904
+      },
+      {
+        "hour": 5,
+        "avg_population": 275118.01,
+        "lift": 0.899
+      },
+      {
+        "hour": 6,
+        "avg_population": 270402.38,
+        "lift": 0.884
+      },
+      {
+        "hour": 7,
+        "avg_population": 262868.96,
+        "lift": 0.859
+      },
+      {
+        "hour": 8,
+        "avg_population": 248054.11,
+        "lift": 0.811
+      },
+      {
+        "hour": 9,
+        "avg_population": 237869.43,
+        "lift": 0.777
+      },
+      {
+        "hour": 10,
+        "avg_population": 232937.19,
+        "lift": 0.761
+      },
+      {
+        "hour": 11,
+        "avg_population": 229699.31,
+        "lift": 0.751
+      },
+      {
+        "hour": 12,
+        "avg_population": 227721.33,
+        "lift": 0.744
+      },
+      {
+        "hour": 13,
+        "avg_population": 226286.77,
+        "lift": 0.739
+      },
+      {
+        "hour": 14,
+        "avg_population": 226601.93,
+        "lift": 0.74
+      },
+      {
+        "hour": 15,
+        "avg_population": 228331.52,
+        "lift": 0.746
+      },
+      {
+        "hour": 16,
+        "avg_population": 231319.34,
+        "lift": 0.756
+      },
+      {
+        "hour": 17,
+        "avg_population": 235448.72,
+        "lift": 0.769
+      },
+      {
+        "hour": 18,
+        "avg_population": 244498.36,
+        "lift": 0.799
+      },
+      {
+        "hour": 19,
+        "avg_population": 252755.02,
+        "lift": 0.826
+      },
+      {
+        "hour": 20,
+        "avg_population": 258980.56,
+        "lift": 0.846
+      },
+      {
+        "hour": 21,
+        "avg_population": 264412.4,
+        "lift": 0.864
+      },
+      {
+        "hour": 22,
+        "avg_population": 270499.93,
+        "lift": 0.884
+      },
+      {
+        "hour": 23,
+        "avg_population": 273160.03,
+        "lift": 0.893
+      }
+    ]
+  },
+  {
+    "district_code": "11350",
+    "name": "노원구",
+    "resident_population": 496552,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 500248.09,
+        "lift": 1.007
+      },
+      {
+        "hour": 1,
+        "avg_population": 501122.75,
+        "lift": 1.009
+      },
+      {
+        "hour": 2,
+        "avg_population": 501965.48,
+        "lift": 1.011
+      },
+      {
+        "hour": 3,
+        "avg_population": 502594.67,
+        "lift": 1.012
+      },
+      {
+        "hour": 4,
+        "avg_population": 501605.07,
+        "lift": 1.01
+      },
+      {
+        "hour": 5,
+        "avg_population": 498217.83,
+        "lift": 1.003
+      },
+      {
+        "hour": 6,
+        "avg_population": 488282.25,
+        "lift": 0.983
+      },
+      {
+        "hour": 7,
+        "avg_population": 473381.03,
+        "lift": 0.953
+      },
+      {
+        "hour": 8,
+        "avg_population": 451286.02,
+        "lift": 0.909
+      },
+      {
+        "hour": 9,
+        "avg_population": 440671.78,
+        "lift": 0.887
+      },
+      {
+        "hour": 10,
+        "avg_population": 434573.93,
+        "lift": 0.875
+      },
+      {
+        "hour": 11,
+        "avg_population": 430071.68,
+        "lift": 0.866
+      },
+      {
+        "hour": 12,
+        "avg_population": 427274.92,
+        "lift": 0.86
+      },
+      {
+        "hour": 13,
+        "avg_population": 426834.32,
+        "lift": 0.86
+      },
+      {
+        "hour": 14,
+        "avg_population": 427380.07,
+        "lift": 0.861
+      },
+      {
+        "hour": 15,
+        "avg_population": 428123.24,
+        "lift": 0.862
+      },
+      {
+        "hour": 16,
+        "avg_population": 430800.98,
+        "lift": 0.868
+      },
+      {
+        "hour": 17,
+        "avg_population": 438486.16,
+        "lift": 0.883
+      },
+      {
+        "hour": 18,
+        "avg_population": 455139.19,
+        "lift": 0.917
+      },
+      {
+        "hour": 19,
+        "avg_population": 470414.59,
+        "lift": 0.947
+      },
+      {
+        "hour": 20,
+        "avg_population": 478449.54,
+        "lift": 0.964
+      },
+      {
+        "hour": 21,
+        "avg_population": 485185.45,
+        "lift": 0.977
+      },
+      {
+        "hour": 22,
+        "avg_population": 488869.95,
+        "lift": 0.985
+      },
+      {
+        "hour": 23,
+        "avg_population": 496772.41,
+        "lift": 1.0
+      }
+    ]
+  },
+  {
+    "district_code": "11380",
+    "name": "은평구",
+    "resident_population": 465350,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 462115.5,
+        "lift": 0.993
+      },
+      {
+        "hour": 1,
+        "avg_population": 463420.96,
+        "lift": 0.996
+      },
+      {
+        "hour": 2,
+        "avg_population": 464433.53,
+        "lift": 0.998
+      },
+      {
+        "hour": 3,
+        "avg_population": 464893.69,
+        "lift": 0.999
+      },
+      {
+        "hour": 4,
+        "avg_population": 463329.99,
+        "lift": 0.996
+      },
+      {
+        "hour": 5,
+        "avg_population": 459678.39,
+        "lift": 0.988
+      },
+      {
+        "hour": 6,
+        "avg_population": 450486.12,
+        "lift": 0.968
+      },
+      {
+        "hour": 7,
+        "avg_population": 431671.76,
+        "lift": 0.928
+      },
+      {
+        "hour": 8,
+        "avg_population": 398064.92,
+        "lift": 0.855
+      },
+      {
+        "hour": 9,
+        "avg_population": 377856.74,
+        "lift": 0.812
+      },
+      {
+        "hour": 10,
+        "avg_population": 368234.85,
+        "lift": 0.791
+      },
+      {
+        "hour": 11,
+        "avg_population": 361444.29,
+        "lift": 0.777
+      },
+      {
+        "hour": 12,
+        "avg_population": 357058.23,
+        "lift": 0.767
+      },
+      {
+        "hour": 13,
+        "avg_population": 354058.2,
+        "lift": 0.761
+      },
+      {
+        "hour": 14,
+        "avg_population": 354301.95,
+        "lift": 0.761
+      },
+      {
+        "hour": 15,
+        "avg_population": 357924.72,
+        "lift": 0.769
+      },
+      {
+        "hour": 16,
+        "avg_population": 364156.36,
+        "lift": 0.783
+      },
+      {
+        "hour": 17,
+        "avg_population": 374447.48,
+        "lift": 0.805
+      },
+      {
+        "hour": 18,
+        "avg_population": 396298.94,
+        "lift": 0.852
+      },
+      {
+        "hour": 19,
+        "avg_population": 413579.8,
+        "lift": 0.889
+      },
+      {
+        "hour": 20,
+        "avg_population": 425119.76,
+        "lift": 0.914
+      },
+      {
+        "hour": 21,
+        "avg_population": 436181.38,
+        "lift": 0.937
+      },
+      {
+        "hour": 22,
+        "avg_population": 447321.67,
+        "lift": 0.961
+      },
+      {
+        "hour": 23,
+        "avg_population": 456847.49,
+        "lift": 0.982
+      }
+    ]
+  },
+  {
+    "district_code": "11410",
+    "name": "서대문구",
+    "resident_population": 318622,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 345100.11,
+        "lift": 1.083
+      },
+      {
+        "hour": 1,
+        "avg_population": 344475.77,
+        "lift": 1.081
+      },
+      {
+        "hour": 2,
+        "avg_population": 344351.99,
+        "lift": 1.081
+      },
+      {
+        "hour": 3,
+        "avg_population": 344270.7,
+        "lift": 1.08
+      },
+      {
+        "hour": 4,
+        "avg_population": 344635.18,
+        "lift": 1.082
+      },
+      {
+        "hour": 5,
+        "avg_population": 344782.84,
+        "lift": 1.082
+      },
+      {
+        "hour": 6,
+        "avg_population": 346551.03,
+        "lift": 1.088
+      },
+      {
+        "hour": 7,
+        "avg_population": 355475.77,
+        "lift": 1.116
+      },
+      {
+        "hour": 8,
+        "avg_population": 376171.43,
+        "lift": 1.181
+      },
+      {
+        "hour": 9,
+        "avg_population": 385636.34,
+        "lift": 1.21
+      },
+      {
+        "hour": 10,
+        "avg_population": 389346.2,
+        "lift": 1.222
+      },
+      {
+        "hour": 11,
+        "avg_population": 383354.8,
+        "lift": 1.203
+      },
+      {
+        "hour": 12,
+        "avg_population": 386667.61,
+        "lift": 1.214
+      },
+      {
+        "hour": 13,
+        "avg_population": 392858.18,
+        "lift": 1.233
+      },
+      {
+        "hour": 14,
+        "avg_population": 393393.33,
+        "lift": 1.235
+      },
+      {
+        "hour": 15,
+        "avg_population": 389146.91,
+        "lift": 1.221
+      },
+      {
+        "hour": 16,
+        "avg_population": 383152.06,
+        "lift": 1.203
+      },
+      {
+        "hour": 17,
+        "avg_population": 371080.53,
+        "lift": 1.165
+      },
+      {
+        "hour": 18,
+        "avg_population": 352836.0,
+        "lift": 1.107
+      },
+      {
+        "hour": 19,
+        "avg_population": 349382.51,
+        "lift": 1.097
+      },
+      {
+        "hour": 20,
+        "avg_population": 347103.14,
+        "lift": 1.089
+      },
+      {
+        "hour": 21,
+        "avg_population": 344932.07,
+        "lift": 1.083
+      },
+      {
+        "hour": 22,
+        "avg_population": 343371.94,
+        "lift": 1.078
+      },
+      {
+        "hour": 23,
+        "avg_population": 345359.41,
+        "lift": 1.084
+      }
+    ]
+  },
+  {
+    "district_code": "11440",
+    "name": "마포구",
+    "resident_population": 372745,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 406129.11,
+        "lift": 1.09
+      },
+      {
+        "hour": 1,
+        "avg_population": 404576.84,
+        "lift": 1.085
+      },
+      {
+        "hour": 2,
+        "avg_population": 403778.78,
+        "lift": 1.083
+      },
+      {
+        "hour": 3,
+        "avg_population": 403438.85,
+        "lift": 1.082
+      },
+      {
+        "hour": 4,
+        "avg_population": 403688.62,
+        "lift": 1.083
+      },
+      {
+        "hour": 5,
+        "avg_population": 406635.83,
+        "lift": 1.091
+      },
+      {
+        "hour": 6,
+        "avg_population": 409465.94,
+        "lift": 1.099
+      },
+      {
+        "hour": 7,
+        "avg_population": 415294.25,
+        "lift": 1.114
+      },
+      {
+        "hour": 8,
+        "avg_population": 426509.66,
+        "lift": 1.144
+      },
+      {
+        "hour": 9,
+        "avg_population": 440401.95,
+        "lift": 1.182
+      },
+      {
+        "hour": 10,
+        "avg_population": 448629.62,
+        "lift": 1.204
+      },
+      {
+        "hour": 11,
+        "avg_population": 455997.73,
+        "lift": 1.223
+      },
+      {
+        "hour": 12,
+        "avg_population": 463294.56,
+        "lift": 1.243
+      },
+      {
+        "hour": 13,
+        "avg_population": 468997.75,
+        "lift": 1.258
+      },
+      {
+        "hour": 14,
+        "avg_population": 472743.04,
+        "lift": 1.268
+      },
+      {
+        "hour": 15,
+        "avg_population": 475730.99,
+        "lift": 1.276
+      },
+      {
+        "hour": 16,
+        "avg_population": 478980.61,
+        "lift": 1.285
+      },
+      {
+        "hour": 17,
+        "avg_population": 481431.21,
+        "lift": 1.292
+      },
+      {
+        "hour": 18,
+        "avg_population": 480859.39,
+        "lift": 1.29
+      },
+      {
+        "hour": 19,
+        "avg_population": 472129.11,
+        "lift": 1.267
+      },
+      {
+        "hour": 20,
+        "avg_population": 461644.18,
+        "lift": 1.238
+      },
+      {
+        "hour": 21,
+        "avg_population": 448522.78,
+        "lift": 1.203
+      },
+      {
+        "hour": 22,
+        "avg_population": 431782.92,
+        "lift": 1.158
+      },
+      {
+        "hour": 23,
+        "avg_population": 413353.86,
+        "lift": 1.109
+      }
+    ]
+  },
+  {
+    "district_code": "11470",
+    "name": "양천구",
+    "resident_population": 434351,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 385020.03,
+        "lift": 0.886
+      },
+      {
+        "hour": 1,
+        "avg_population": 386558.71,
+        "lift": 0.89
+      },
+      {
+        "hour": 2,
+        "avg_population": 387877.63,
+        "lift": 0.893
+      },
+      {
+        "hour": 3,
+        "avg_population": 389004.48,
+        "lift": 0.896
+      },
+      {
+        "hour": 4,
+        "avg_population": 389440.25,
+        "lift": 0.897
+      },
+      {
+        "hour": 5,
+        "avg_population": 387696.7,
+        "lift": 0.893
+      },
+      {
+        "hour": 6,
+        "avg_population": 381551.53,
+        "lift": 0.878
+      },
+      {
+        "hour": 7,
+        "avg_population": 366595.35,
+        "lift": 0.844
+      },
+      {
+        "hour": 8,
+        "avg_population": 346968.56,
+        "lift": 0.799
+      },
+      {
+        "hour": 9,
+        "avg_population": 335265.25,
+        "lift": 0.772
+      },
+      {
+        "hour": 10,
+        "avg_population": 328921.08,
+        "lift": 0.757
+      },
+      {
+        "hour": 11,
+        "avg_population": 323989.97,
+        "lift": 0.746
+      },
+      {
+        "hour": 12,
+        "avg_population": 321892.82,
+        "lift": 0.741
+      },
+      {
+        "hour": 13,
+        "avg_population": 321845.85,
+        "lift": 0.741
+      },
+      {
+        "hour": 14,
+        "avg_population": 323676.08,
+        "lift": 0.745
+      },
+      {
+        "hour": 15,
+        "avg_population": 327636.99,
+        "lift": 0.754
+      },
+      {
+        "hour": 16,
+        "avg_population": 334048.13,
+        "lift": 0.769
+      },
+      {
+        "hour": 17,
+        "avg_population": 344325.8,
+        "lift": 0.793
+      },
+      {
+        "hour": 18,
+        "avg_population": 356626.75,
+        "lift": 0.821
+      },
+      {
+        "hour": 19,
+        "avg_population": 368550.01,
+        "lift": 0.849
+      },
+      {
+        "hour": 20,
+        "avg_population": 374014.64,
+        "lift": 0.861
+      },
+      {
+        "hour": 21,
+        "avg_population": 380480.17,
+        "lift": 0.876
+      },
+      {
+        "hour": 22,
+        "avg_population": 380805.14,
+        "lift": 0.877
+      },
+      {
+        "hour": 23,
+        "avg_population": 379483.96,
+        "lift": 0.874
+      }
+    ]
+  },
+  {
+    "district_code": "11500",
+    "name": "강서구",
+    "resident_population": 562194,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 543935.06,
+        "lift": 0.968
+      },
+      {
+        "hour": 1,
+        "avg_population": 544937.11,
+        "lift": 0.969
+      },
+      {
+        "hour": 2,
+        "avg_population": 546159.09,
+        "lift": 0.971
+      },
+      {
+        "hour": 3,
+        "avg_population": 547354.96,
+        "lift": 0.974
+      },
+      {
+        "hour": 4,
+        "avg_population": 549509.69,
+        "lift": 0.977
+      },
+      {
+        "hour": 5,
+        "avg_population": 553164.24,
+        "lift": 0.984
+      },
+      {
+        "hour": 6,
+        "avg_population": 556139.93,
+        "lift": 0.989
+      },
+      {
+        "hour": 7,
+        "avg_population": 552883.74,
+        "lift": 0.983
+      },
+      {
+        "hour": 8,
+        "avg_population": 538875.81,
+        "lift": 0.959
+      },
+      {
+        "hour": 9,
+        "avg_population": 532574.0,
+        "lift": 0.947
+      },
+      {
+        "hour": 10,
+        "avg_population": 529419.66,
+        "lift": 0.942
+      },
+      {
+        "hour": 11,
+        "avg_population": 526013.86,
+        "lift": 0.936
+      },
+      {
+        "hour": 12,
+        "avg_population": 523590.57,
+        "lift": 0.931
+      },
+      {
+        "hour": 13,
+        "avg_population": 522912.28,
+        "lift": 0.93
+      },
+      {
+        "hour": 14,
+        "avg_population": 522251.06,
+        "lift": 0.929
+      },
+      {
+        "hour": 15,
+        "avg_population": 521821.68,
+        "lift": 0.928
+      },
+      {
+        "hour": 16,
+        "avg_population": 521203.89,
+        "lift": 0.927
+      },
+      {
+        "hour": 17,
+        "avg_population": 519994.79,
+        "lift": 0.925
+      },
+      {
+        "hour": 18,
+        "avg_population": 522320.23,
+        "lift": 0.929
+      },
+      {
+        "hour": 19,
+        "avg_population": 525473.15,
+        "lift": 0.935
+      },
+      {
+        "hour": 20,
+        "avg_population": 528748.04,
+        "lift": 0.941
+      },
+      {
+        "hour": 21,
+        "avg_population": 532718.85,
+        "lift": 0.948
+      },
+      {
+        "hour": 22,
+        "avg_population": 538267.75,
+        "lift": 0.957
+      },
+      {
+        "hour": 23,
+        "avg_population": 540825.74,
+        "lift": 0.962
+      }
+    ]
+  },
+  {
+    "district_code": "11530",
+    "name": "구로구",
+    "resident_population": 411916,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 388708.24,
+        "lift": 0.944
+      },
+      {
+        "hour": 1,
+        "avg_population": 389285.52,
+        "lift": 0.945
+      },
+      {
+        "hour": 2,
+        "avg_population": 389878.98,
+        "lift": 0.947
+      },
+      {
+        "hour": 3,
+        "avg_population": 390475.82,
+        "lift": 0.948
+      },
+      {
+        "hour": 4,
+        "avg_population": 390983.31,
+        "lift": 0.949
+      },
+      {
+        "hour": 5,
+        "avg_population": 388345.74,
+        "lift": 0.943
+      },
+      {
+        "hour": 6,
+        "avg_population": 385944.24,
+        "lift": 0.937
+      },
+      {
+        "hour": 7,
+        "avg_population": 390508.12,
+        "lift": 0.948
+      },
+      {
+        "hour": 8,
+        "avg_population": 386868.82,
+        "lift": 0.939
+      },
+      {
+        "hour": 9,
+        "avg_population": 381866.86,
+        "lift": 0.927
+      },
+      {
+        "hour": 10,
+        "avg_population": 379780.83,
+        "lift": 0.922
+      },
+      {
+        "hour": 11,
+        "avg_population": 376507.72,
+        "lift": 0.914
+      },
+      {
+        "hour": 12,
+        "avg_population": 375754.74,
+        "lift": 0.912
+      },
+      {
+        "hour": 13,
+        "avg_population": 374968.09,
+        "lift": 0.91
+      },
+      {
+        "hour": 14,
+        "avg_population": 376093.0,
+        "lift": 0.913
+      },
+      {
+        "hour": 15,
+        "avg_population": 377623.32,
+        "lift": 0.917
+      },
+      {
+        "hour": 16,
+        "avg_population": 380560.44,
+        "lift": 0.924
+      },
+      {
+        "hour": 17,
+        "avg_population": 385213.1,
+        "lift": 0.935
+      },
+      {
+        "hour": 18,
+        "avg_population": 390110.28,
+        "lift": 0.947
+      },
+      {
+        "hour": 19,
+        "avg_population": 386166.42,
+        "lift": 0.937
+      },
+      {
+        "hour": 20,
+        "avg_population": 388169.73,
+        "lift": 0.942
+      },
+      {
+        "hour": 21,
+        "avg_population": 390362.8,
+        "lift": 0.948
+      },
+      {
+        "hour": 22,
+        "avg_population": 393003.65,
+        "lift": 0.954
+      },
+      {
+        "hour": 23,
+        "avg_population": 387908.73,
+        "lift": 0.942
+      }
+    ]
+  },
+  {
+    "district_code": "11545",
+    "name": "금천구",
+    "resident_population": 239070,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 203718.17,
+        "lift": 0.852
+      },
+      {
+        "hour": 1,
+        "avg_population": 204229.27,
+        "lift": 0.854
+      },
+      {
+        "hour": 2,
+        "avg_population": 204893.76,
+        "lift": 0.857
+      },
+      {
+        "hour": 3,
+        "avg_population": 205369.33,
+        "lift": 0.859
+      },
+      {
+        "hour": 4,
+        "avg_population": 205086.83,
+        "lift": 0.858
+      },
+      {
+        "hour": 5,
+        "avg_population": 204375.06,
+        "lift": 0.855
+      },
+      {
+        "hour": 6,
+        "avg_population": 207458.65,
+        "lift": 0.868
+      },
+      {
+        "hour": 7,
+        "avg_population": 217243.44,
+        "lift": 0.909
+      },
+      {
+        "hour": 8,
+        "avg_population": 235669.69,
+        "lift": 0.986
+      },
+      {
+        "hour": 9,
+        "avg_population": 245333.82,
+        "lift": 1.026
+      },
+      {
+        "hour": 10,
+        "avg_population": 247444.65,
+        "lift": 1.035
+      },
+      {
+        "hour": 11,
+        "avg_population": 246943.36,
+        "lift": 1.033
+      },
+      {
+        "hour": 12,
+        "avg_population": 247989.28,
+        "lift": 1.037
+      },
+      {
+        "hour": 13,
+        "avg_population": 247814.87,
+        "lift": 1.037
+      },
+      {
+        "hour": 14,
+        "avg_population": 247372.4,
+        "lift": 1.035
+      },
+      {
+        "hour": 15,
+        "avg_population": 246563.99,
+        "lift": 1.031
+      },
+      {
+        "hour": 16,
+        "avg_population": 245151.82,
+        "lift": 1.025
+      },
+      {
+        "hour": 17,
+        "avg_population": 237341.37,
+        "lift": 0.993
+      },
+      {
+        "hour": 18,
+        "avg_population": 222098.86,
+        "lift": 0.929
+      },
+      {
+        "hour": 19,
+        "avg_population": 211269.06,
+        "lift": 0.884
+      },
+      {
+        "hour": 20,
+        "avg_population": 207616.96,
+        "lift": 0.868
+      },
+      {
+        "hour": 21,
+        "avg_population": 205655.02,
+        "lift": 0.86
+      },
+      {
+        "hour": 22,
+        "avg_population": 206108.47,
+        "lift": 0.862
+      },
+      {
+        "hour": 23,
+        "avg_population": 202177.22,
+        "lift": 0.846
+      }
+    ]
+  },
+  {
+    "district_code": "11560",
+    "name": "영등포구",
+    "resident_population": 397173,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 416411.68,
+        "lift": 1.048
+      },
+      {
+        "hour": 1,
+        "avg_population": 415251.75,
+        "lift": 1.046
+      },
+      {
+        "hour": 2,
+        "avg_population": 415176.59,
+        "lift": 1.045
+      },
+      {
+        "hour": 3,
+        "avg_population": 416003.03,
+        "lift": 1.047
+      },
+      {
+        "hour": 4,
+        "avg_population": 418302.0,
+        "lift": 1.053
+      },
+      {
+        "hour": 5,
+        "avg_population": 421477.15,
+        "lift": 1.061
+      },
+      {
+        "hour": 6,
+        "avg_population": 432562.73,
+        "lift": 1.089
+      },
+      {
+        "hour": 7,
+        "avg_population": 474519.11,
+        "lift": 1.195
+      },
+      {
+        "hour": 8,
+        "avg_population": 523576.85,
+        "lift": 1.318
+      },
+      {
+        "hour": 9,
+        "avg_population": 540599.98,
+        "lift": 1.361
+      },
+      {
+        "hour": 10,
+        "avg_population": 549369.41,
+        "lift": 1.383
+      },
+      {
+        "hour": 11,
+        "avg_population": 556072.73,
+        "lift": 1.4
+      },
+      {
+        "hour": 12,
+        "avg_population": 561362.59,
+        "lift": 1.413
+      },
+      {
+        "hour": 13,
+        "avg_population": 564928.92,
+        "lift": 1.422
+      },
+      {
+        "hour": 14,
+        "avg_population": 563739.82,
+        "lift": 1.419
+      },
+      {
+        "hour": 15,
+        "avg_population": 559924.9,
+        "lift": 1.41
+      },
+      {
+        "hour": 16,
+        "avg_population": 554676.12,
+        "lift": 1.397
+      },
+      {
+        "hour": 17,
+        "avg_population": 540016.53,
+        "lift": 1.36
+      },
+      {
+        "hour": 18,
+        "avg_population": 506232.31,
+        "lift": 1.275
+      },
+      {
+        "hour": 19,
+        "avg_population": 479143.77,
+        "lift": 1.206
+      },
+      {
+        "hour": 20,
+        "avg_population": 461808.59,
+        "lift": 1.163
+      },
+      {
+        "hour": 21,
+        "avg_population": 448637.64,
+        "lift": 1.13
+      },
+      {
+        "hour": 22,
+        "avg_population": 438992.56,
+        "lift": 1.105
+      },
+      {
+        "hour": 23,
+        "avg_population": 420505.05,
+        "lift": 1.059
+      }
+    ]
+  },
+  {
+    "district_code": "11590",
+    "name": "동작구",
+    "resident_population": 387352,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 393163.93,
+        "lift": 1.015
+      },
+      {
+        "hour": 1,
+        "avg_population": 394526.58,
+        "lift": 1.019
+      },
+      {
+        "hour": 2,
+        "avg_population": 395844.24,
+        "lift": 1.022
+      },
+      {
+        "hour": 3,
+        "avg_population": 397054.43,
+        "lift": 1.025
+      },
+      {
+        "hour": 4,
+        "avg_population": 396796.5,
+        "lift": 1.024
+      },
+      {
+        "hour": 5,
+        "avg_population": 397831.05,
+        "lift": 1.027
+      },
+      {
+        "hour": 6,
+        "avg_population": 394194.44,
+        "lift": 1.018
+      },
+      {
+        "hour": 7,
+        "avg_population": 386361.13,
+        "lift": 0.997
+      },
+      {
+        "hour": 8,
+        "avg_population": 363785.18,
+        "lift": 0.939
+      },
+      {
+        "hour": 9,
+        "avg_population": 345919.81,
+        "lift": 0.893
+      },
+      {
+        "hour": 10,
+        "avg_population": 338369.08,
+        "lift": 0.874
+      },
+      {
+        "hour": 11,
+        "avg_population": 333303.38,
+        "lift": 0.86
+      },
+      {
+        "hour": 12,
+        "avg_population": 331304.53,
+        "lift": 0.855
+      },
+      {
+        "hour": 13,
+        "avg_population": 330764.3,
+        "lift": 0.854
+      },
+      {
+        "hour": 14,
+        "avg_population": 331126.23,
+        "lift": 0.855
+      },
+      {
+        "hour": 15,
+        "avg_population": 331708.45,
+        "lift": 0.856
+      },
+      {
+        "hour": 16,
+        "avg_population": 335321.39,
+        "lift": 0.866
+      },
+      {
+        "hour": 17,
+        "avg_population": 344908.89,
+        "lift": 0.89
+      },
+      {
+        "hour": 18,
+        "avg_population": 362060.12,
+        "lift": 0.935
+      },
+      {
+        "hour": 19,
+        "avg_population": 368930.36,
+        "lift": 0.952
+      },
+      {
+        "hour": 20,
+        "avg_population": 375736.75,
+        "lift": 0.97
+      },
+      {
+        "hour": 21,
+        "avg_population": 381486.76,
+        "lift": 0.985
+      },
+      {
+        "hour": 22,
+        "avg_population": 386421.5,
+        "lift": 0.998
+      },
+      {
+        "hour": 23,
+        "avg_population": 389225.57,
+        "lift": 1.005
+      }
+    ]
+  },
+  {
+    "district_code": "11620",
+    "name": "관악구",
+    "resident_population": 495620,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 495032.6,
+        "lift": 0.999
+      },
+      {
+        "hour": 1,
+        "avg_population": 496695.95,
+        "lift": 1.002
+      },
+      {
+        "hour": 2,
+        "avg_population": 498473.21,
+        "lift": 1.006
+      },
+      {
+        "hour": 3,
+        "avg_population": 499732.88,
+        "lift": 1.008
+      },
+      {
+        "hour": 4,
+        "avg_population": 499830.79,
+        "lift": 1.008
+      },
+      {
+        "hour": 5,
+        "avg_population": 496984.3,
+        "lift": 1.003
+      },
+      {
+        "hour": 6,
+        "avg_population": 488956.06,
+        "lift": 0.987
+      },
+      {
+        "hour": 7,
+        "avg_population": 469734.16,
+        "lift": 0.948
+      },
+      {
+        "hour": 8,
+        "avg_population": 433528.23,
+        "lift": 0.875
+      },
+      {
+        "hour": 9,
+        "avg_population": 410674.2,
+        "lift": 0.829
+      },
+      {
+        "hour": 10,
+        "avg_population": 401615.84,
+        "lift": 0.81
+      },
+      {
+        "hour": 11,
+        "avg_population": 396778.21,
+        "lift": 0.801
+      },
+      {
+        "hour": 12,
+        "avg_population": 393284.02,
+        "lift": 0.794
+      },
+      {
+        "hour": 13,
+        "avg_population": 390023.97,
+        "lift": 0.787
+      },
+      {
+        "hour": 14,
+        "avg_population": 388928.55,
+        "lift": 0.785
+      },
+      {
+        "hour": 15,
+        "avg_population": 391175.44,
+        "lift": 0.789
+      },
+      {
+        "hour": 16,
+        "avg_population": 395400.3,
+        "lift": 0.798
+      },
+      {
+        "hour": 17,
+        "avg_population": 405380.0,
+        "lift": 0.818
+      },
+      {
+        "hour": 18,
+        "avg_population": 427393.14,
+        "lift": 0.862
+      },
+      {
+        "hour": 19,
+        "avg_population": 446104.91,
+        "lift": 0.9
+      },
+      {
+        "hour": 20,
+        "avg_population": 457987.21,
+        "lift": 0.924
+      },
+      {
+        "hour": 21,
+        "avg_population": 469564.21,
+        "lift": 0.947
+      },
+      {
+        "hour": 22,
+        "avg_population": 481414.84,
+        "lift": 0.971
+      },
+      {
+        "hour": 23,
+        "avg_population": 488681.4,
+        "lift": 0.986
+      }
+    ]
+  },
+  {
+    "district_code": "11650",
+    "name": "서초구",
+    "resident_population": 413076,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 469205.52,
+        "lift": 1.136
+      },
+      {
+        "hour": 1,
+        "avg_population": 467235.14,
+        "lift": 1.131
+      },
+      {
+        "hour": 2,
+        "avg_population": 466505.58,
+        "lift": 1.129
+      },
+      {
+        "hour": 3,
+        "avg_population": 466785.87,
+        "lift": 1.13
+      },
+      {
+        "hour": 4,
+        "avg_population": 469960.9,
+        "lift": 1.138
+      },
+      {
+        "hour": 5,
+        "avg_population": 481507.46,
+        "lift": 1.166
+      },
+      {
+        "hour": 6,
+        "avg_population": 513325.86,
+        "lift": 1.243
+      },
+      {
+        "hour": 7,
+        "avg_population": 563046.09,
+        "lift": 1.363
+      },
+      {
+        "hour": 8,
+        "avg_population": 625017.56,
+        "lift": 1.513
+      },
+      {
+        "hour": 9,
+        "avg_population": 667491.68,
+        "lift": 1.616
+      },
+      {
+        "hour": 10,
+        "avg_population": 687519.72,
+        "lift": 1.664
+      },
+      {
+        "hour": 11,
+        "avg_population": 694730.45,
+        "lift": 1.682
+      },
+      {
+        "hour": 12,
+        "avg_population": 702882.85,
+        "lift": 1.702
+      },
+      {
+        "hour": 13,
+        "avg_population": 709413.33,
+        "lift": 1.717
+      },
+      {
+        "hour": 14,
+        "avg_population": 709308.11,
+        "lift": 1.717
+      },
+      {
+        "hour": 15,
+        "avg_population": 703405.22,
+        "lift": 1.703
+      },
+      {
+        "hour": 16,
+        "avg_population": 692783.77,
+        "lift": 1.677
+      },
+      {
+        "hour": 17,
+        "avg_population": 674696.31,
+        "lift": 1.633
+      },
+      {
+        "hour": 18,
+        "avg_population": 635837.48,
+        "lift": 1.539
+      },
+      {
+        "hour": 19,
+        "avg_population": 589091.18,
+        "lift": 1.426
+      },
+      {
+        "hour": 20,
+        "avg_population": 559199.08,
+        "lift": 1.354
+      },
+      {
+        "hour": 21,
+        "avg_population": 534524.91,
+        "lift": 1.294
+      },
+      {
+        "hour": 22,
+        "avg_population": 508924.73,
+        "lift": 1.232
+      },
+      {
+        "hour": 23,
+        "avg_population": 477876.4,
+        "lift": 1.157
+      }
+    ]
+  },
+  {
+    "district_code": "11680",
+    "name": "강남구",
+    "resident_population": 563215,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 680268.2,
+        "lift": 1.208
+      },
+      {
+        "hour": 1,
+        "avg_population": 675501.69,
+        "lift": 1.199
+      },
+      {
+        "hour": 2,
+        "avg_population": 673101.07,
+        "lift": 1.195
+      },
+      {
+        "hour": 3,
+        "avg_population": 672006.69,
+        "lift": 1.193
+      },
+      {
+        "hour": 4,
+        "avg_population": 673524.53,
+        "lift": 1.196
+      },
+      {
+        "hour": 5,
+        "avg_population": 681353.71,
+        "lift": 1.21
+      },
+      {
+        "hour": 6,
+        "avg_population": 709039.16,
+        "lift": 1.259
+      },
+      {
+        "hour": 7,
+        "avg_population": 771849.65,
+        "lift": 1.37
+      },
+      {
+        "hour": 8,
+        "avg_population": 887251.77,
+        "lift": 1.575
+      },
+      {
+        "hour": 9,
+        "avg_population": 987486.82,
+        "lift": 1.753
+      },
+      {
+        "hour": 10,
+        "avg_population": 1030311.93,
+        "lift": 1.829
+      },
+      {
+        "hour": 11,
+        "avg_population": 1053570.67,
+        "lift": 1.871
+      },
+      {
+        "hour": 12,
+        "avg_population": 1067994.58,
+        "lift": 1.896
+      },
+      {
+        "hour": 13,
+        "avg_population": 1080113.17,
+        "lift": 1.918
+      },
+      {
+        "hour": 14,
+        "avg_population": 1083110.03,
+        "lift": 1.923
+      },
+      {
+        "hour": 15,
+        "avg_population": 1073844.03,
+        "lift": 1.907
+      },
+      {
+        "hour": 16,
+        "avg_population": 1054338.7,
+        "lift": 1.872
+      },
+      {
+        "hour": 17,
+        "avg_population": 1013955.56,
+        "lift": 1.8
+      },
+      {
+        "hour": 18,
+        "avg_population": 932565.82,
+        "lift": 1.656
+      },
+      {
+        "hour": 19,
+        "avg_population": 860645.48,
+        "lift": 1.528
+      },
+      {
+        "hour": 20,
+        "avg_population": 818295.01,
+        "lift": 1.453
+      },
+      {
+        "hour": 21,
+        "avg_population": 779431.86,
+        "lift": 1.384
+      },
+      {
+        "hour": 22,
+        "avg_population": 731398.98,
+        "lift": 1.299
+      },
+      {
+        "hour": 23,
+        "avg_population": 697228.77,
+        "lift": 1.238
+      }
+    ]
+  },
+  {
+    "district_code": "11710",
+    "name": "송파구",
+    "resident_population": 656310,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 724705.16,
+        "lift": 1.104
+      },
+      {
+        "hour": 1,
+        "avg_population": 725614.33,
+        "lift": 1.106
+      },
+      {
+        "hour": 2,
+        "avg_population": 727058.33,
+        "lift": 1.108
+      },
+      {
+        "hour": 3,
+        "avg_population": 728751.82,
+        "lift": 1.11
+      },
+      {
+        "hour": 4,
+        "avg_population": 730058.01,
+        "lift": 1.112
+      },
+      {
+        "hour": 5,
+        "avg_population": 731624.36,
+        "lift": 1.115
+      },
+      {
+        "hour": 6,
+        "avg_population": 733203.23,
+        "lift": 1.117
+      },
+      {
+        "hour": 7,
+        "avg_population": 732298.31,
+        "lift": 1.116
+      },
+      {
+        "hour": 8,
+        "avg_population": 731594.35,
+        "lift": 1.115
+      },
+      {
+        "hour": 9,
+        "avg_population": 731089.67,
+        "lift": 1.114
+      },
+      {
+        "hour": 10,
+        "avg_population": 730284.81,
+        "lift": 1.113
+      },
+      {
+        "hour": 11,
+        "avg_population": 728969.16,
+        "lift": 1.111
+      },
+      {
+        "hour": 12,
+        "avg_population": 730982.48,
+        "lift": 1.114
+      },
+      {
+        "hour": 13,
+        "avg_population": 734672.72,
+        "lift": 1.119
+      },
+      {
+        "hour": 14,
+        "avg_population": 736029.62,
+        "lift": 1.121
+      },
+      {
+        "hour": 15,
+        "avg_population": 736571.0,
+        "lift": 1.122
+      },
+      {
+        "hour": 16,
+        "avg_population": 737645.89,
+        "lift": 1.124
+      },
+      {
+        "hour": 17,
+        "avg_population": 742429.01,
+        "lift": 1.131
+      },
+      {
+        "hour": 18,
+        "avg_population": 746043.85,
+        "lift": 1.137
+      },
+      {
+        "hour": 19,
+        "avg_population": 746103.27,
+        "lift": 1.137
+      },
+      {
+        "hour": 20,
+        "avg_population": 741623.94,
+        "lift": 1.13
+      },
+      {
+        "hour": 21,
+        "avg_population": 734046.69,
+        "lift": 1.118
+      },
+      {
+        "hour": 22,
+        "avg_population": 727454.87,
+        "lift": 1.108
+      },
+      {
+        "hour": 23,
+        "avg_population": 722706.71,
+        "lift": 1.101
+      }
+    ]
+  },
+  {
+    "district_code": "11740",
+    "name": "강동구",
+    "resident_population": 481474,
+    "hourly": [
+      {
+        "hour": 0,
+        "avg_population": 534210.26,
+        "lift": 1.11
+      },
+      {
+        "hour": 1,
+        "avg_population": 536106.07,
+        "lift": 1.113
+      },
+      {
+        "hour": 2,
+        "avg_population": 537954.34,
+        "lift": 1.117
+      },
+      {
+        "hour": 3,
+        "avg_population": 539500.23,
+        "lift": 1.121
+      },
+      {
+        "hour": 4,
+        "avg_population": 540232.03,
+        "lift": 1.122
+      },
+      {
+        "hour": 5,
+        "avg_population": 540250.58,
+        "lift": 1.122
+      },
+      {
+        "hour": 6,
+        "avg_population": 535017.04,
+        "lift": 1.111
+      },
+      {
+        "hour": 7,
+        "avg_population": 521152.01,
+        "lift": 1.082
+      },
+      {
+        "hour": 8,
+        "avg_population": 494615.73,
+        "lift": 1.027
+      },
+      {
+        "hour": 9,
+        "avg_population": 478788.59,
+        "lift": 0.994
+      },
+      {
+        "hour": 10,
+        "avg_population": 469695.6,
+        "lift": 0.976
+      },
+      {
+        "hour": 11,
+        "avg_population": 462892.34,
+        "lift": 0.961
+      },
+      {
+        "hour": 12,
+        "avg_population": 458434.3,
+        "lift": 0.952
+      },
+      {
+        "hour": 13,
+        "avg_population": 457474.97,
+        "lift": 0.95
+      },
+      {
+        "hour": 14,
+        "avg_population": 458869.4,
+        "lift": 0.953
+      },
+      {
+        "hour": 15,
+        "avg_population": 460334.01,
+        "lift": 0.956
+      },
+      {
+        "hour": 16,
+        "avg_population": 462323.26,
+        "lift": 0.96
+      },
+      {
+        "hour": 17,
+        "avg_population": 466545.27,
+        "lift": 0.969
+      },
+      {
+        "hour": 18,
+        "avg_population": 480230.87,
+        "lift": 0.997
+      },
+      {
+        "hour": 19,
+        "avg_population": 494151.9,
+        "lift": 1.026
+      },
+      {
+        "hour": 20,
+        "avg_population": 503529.85,
+        "lift": 1.046
+      },
+      {
+        "hour": 21,
+        "avg_population": 512710.31,
+        "lift": 1.065
+      },
+      {
+        "hour": 22,
+        "avg_population": 523193.74,
+        "lift": 1.087
+      },
+      {
+        "hour": 23,
+        "avg_population": 526750.33,
+        "lift": 1.094
+      }
+    ]
+  }
+]

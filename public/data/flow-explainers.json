@@ -1,0 +1,1897 @@
+[
+  {
+    "district_code": "11110",
+    "name": "종로구",
+    "snapshot_date": "20260228",
+    "day_total": 269465.94,
+    "night_total": 46839.89,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 234902.04,
+        "share": 0.872
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 18995.08,
+        "share": 0.07
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 11637.03,
+        "share": 0.043
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 2327.92,
+        "share": 0.009
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 1062.61,
+        "share": 0.004
+      },
+      {
+        "purpose_code": 5,
+        "label": "병원",
+        "count": 541.26,
+        "share": 0.002
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 26279.89,
+        "share": 0.561
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 19453.62,
+        "share": 0.415
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 508.58,
+        "share": 0.011
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 375.33,
+        "share": 0.008
+      },
+      {
+        "purpose_code": 5,
+        "label": "병원",
+        "count": 113.48,
+        "share": 0.002
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 108.99,
+        "share": 0.002
+      }
+    ]
+  },
+  {
+    "district_code": "11140",
+    "name": "중구",
+    "snapshot_date": "20260228",
+    "day_total": 213166.08,
+    "night_total": 42629.19,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 177490.96,
+        "share": 0.833
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 15749.32,
+        "share": 0.074
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 10722.35,
+        "share": 0.05
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 7275.57,
+        "share": 0.034
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 987.92,
+        "share": 0.005
+      },
+      {
+        "purpose_code": 5,
+        "label": "병원",
+        "count": 939.96,
+        "share": 0.004
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 24564.52,
+        "share": 0.576
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 16893.82,
+        "share": 0.396
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 538.92,
+        "share": 0.013
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 303.02,
+        "share": 0.007
+      },
+      {
+        "purpose_code": 5,
+        "label": "병원",
+        "count": 192.53,
+        "share": 0.005
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 136.38,
+        "share": 0.003
+      }
+    ]
+  },
+  {
+    "district_code": "11170",
+    "name": "용산구",
+    "snapshot_date": "20260228",
+    "day_total": 189344.91,
+    "night_total": 63512.45,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 152897.55,
+        "share": 0.808
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 27569.35,
+        "share": 0.146
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 7717.0,
+        "share": 0.041
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 779.35,
+        "share": 0.004
+      },
+      {
+        "purpose_code": 5,
+        "label": "병원",
+        "count": 381.66,
+        "share": 0.002
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 32916.29,
+        "share": 0.518
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 29781.5,
+        "share": 0.469
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 570.76,
+        "share": 0.009
+      },
+      {
+        "purpose_code": 5,
+        "label": "병원",
+        "count": 162.45,
+        "share": 0.003
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 81.45,
+        "share": 0.001
+      }
+    ]
+  },
+  {
+    "district_code": "11200",
+    "name": "성동구",
+    "snapshot_date": "20260228",
+    "day_total": 171404.74,
+    "night_total": 69446.36,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 120229.73,
+        "share": 0.701
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 39521.6,
+        "share": 0.231
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 8520.28,
+        "share": 0.05
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 3031.4,
+        "share": 0.018
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 101.73,
+        "share": 0.001
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 43285.8,
+        "share": 0.623
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 24788.18,
+        "share": 0.357
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 674.7,
+        "share": 0.01
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 632.15,
+        "share": 0.009
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 65.53,
+        "share": 0.001
+      }
+    ]
+  },
+  {
+    "district_code": "11215",
+    "name": "광진구",
+    "snapshot_date": "20260228",
+    "day_total": 180891.57,
+    "night_total": 83143.67,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 123809.88,
+        "share": 0.684
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 43358.38,
+        "share": 0.24
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 8073.41,
+        "share": 0.045
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 3178.59,
+        "share": 0.018
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 1747.56,
+        "share": 0.01
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 723.75,
+        "share": 0.004
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 51587.6,
+        "share": 0.62
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 30091.54,
+        "share": 0.362
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 652.72,
+        "share": 0.008
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 611.14,
+        "share": 0.007
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 150.82,
+        "share": 0.002
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 49.85,
+        "share": 0.001
+      }
+    ]
+  },
+  {
+    "district_code": "11230",
+    "name": "동대문구",
+    "snapshot_date": "20260228",
+    "day_total": 160114.3,
+    "night_total": 79365.52,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 103405.21,
+        "share": 0.646
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 45568.48,
+        "share": 0.285
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 8039.72,
+        "share": 0.05
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 2205.86,
+        "share": 0.014
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 790.7,
+        "share": 0.005
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 104.33,
+        "share": 0.001
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 51578.71,
+        "share": 0.65
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 26488.91,
+        "share": 0.334
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 781.14,
+        "share": 0.01
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 385.23,
+        "share": 0.005
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 72.61,
+        "share": 0.001
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 58.92,
+        "share": 0.001
+      }
+    ]
+  },
+  {
+    "district_code": "11260",
+    "name": "중랑구",
+    "snapshot_date": "20260228",
+    "day_total": 125103.53,
+    "night_total": 72201.12,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 72757.65,
+        "share": 0.582
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 45215.45,
+        "share": 0.361
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 6548.48,
+        "share": 0.052
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 581.95,
+        "share": 0.005
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 48761.26,
+        "share": 0.675
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 22583.89,
+        "share": 0.313
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 724.05,
+        "share": 0.01
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 131.92,
+        "share": 0.002
+      }
+    ]
+  },
+  {
+    "district_code": "11290",
+    "name": "성북구",
+    "snapshot_date": "20260228",
+    "day_total": 159426.11,
+    "night_total": 88749.24,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 93667.18,
+        "share": 0.588
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 54730.12,
+        "share": 0.343
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 7787.6,
+        "share": 0.049
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 2845.79,
+        "share": 0.018
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 377.69,
+        "share": 0.002
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 17.73,
+        "share": 0.0
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 60154.83,
+        "share": 0.678
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 26977.81,
+        "share": 0.304
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 908.67,
+        "share": 0.01
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 626.66,
+        "share": 0.007
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 81.27,
+        "share": 0.001
+      }
+    ]
+  },
+  {
+    "district_code": "11305",
+    "name": "강북구",
+    "snapshot_date": "20260228",
+    "day_total": 115907.97,
+    "night_total": 58213.89,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 70961.78,
+        "share": 0.612
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 35611.19,
+        "share": 0.307
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 6338.67,
+        "share": 0.055
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 2239.94,
+        "share": 0.019
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 756.39,
+        "share": 0.007
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 38135.44,
+        "share": 0.655
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 19150.38,
+        "share": 0.329
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 625.49,
+        "share": 0.011
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 186.94,
+        "share": 0.003
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 115.64,
+        "share": 0.002
+      }
+    ]
+  },
+  {
+    "district_code": "11320",
+    "name": "도봉구",
+    "snapshot_date": "20260228",
+    "day_total": 108775.57,
+    "night_total": 52587.5,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 64820.82,
+        "share": 0.596
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 37853.61,
+        "share": 0.348
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 5475.2,
+        "share": 0.05
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 625.94,
+        "share": 0.006
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 37494.91,
+        "share": 0.713
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 14520.67,
+        "share": 0.276
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 475.25,
+        "share": 0.009
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 96.67,
+        "share": 0.002
+      }
+    ]
+  },
+  {
+    "district_code": "11350",
+    "name": "노원구",
+    "snapshot_date": "20260228",
+    "day_total": 198767.11,
+    "night_total": 96007.4,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 121731.41,
+        "share": 0.612
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 64064.4,
+        "share": 0.322
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 8954.08,
+        "share": 0.045
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 3080.26,
+        "share": 0.015
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 936.96,
+        "share": 0.005
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 66254.53,
+        "share": 0.69
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 28377.2,
+        "share": 0.296
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 812.27,
+        "share": 0.008
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 489.42,
+        "share": 0.005
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 73.98,
+        "share": 0.001
+      }
+    ]
+  },
+  {
+    "district_code": "11380",
+    "name": "은평구",
+    "snapshot_date": "20260228",
+    "day_total": 173944.36,
+    "night_total": 92908.91,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 103448.66,
+        "share": 0.595
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 61331.81,
+        "share": 0.353
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 8017.97,
+        "share": 0.046
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 1145.92,
+        "share": 0.007
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 64713.46,
+        "share": 0.697
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 27124.22,
+        "share": 0.292
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 924.04,
+        "share": 0.01
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 147.19,
+        "share": 0.002
+      }
+    ]
+  },
+  {
+    "district_code": "11410",
+    "name": "서대문구",
+    "snapshot_date": "20260228",
+    "day_total": 143653.86,
+    "night_total": 67038.68,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 89425.2,
+        "share": 0.623
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 40537.38,
+        "share": 0.282
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 7046.21,
+        "share": 0.049
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 2951.93,
+        "share": 0.021
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 2242.8,
+        "share": 0.016
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 1450.34,
+        "share": 0.01
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 44202.84,
+        "share": 0.659
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 21331.16,
+        "share": 0.318
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 579.41,
+        "share": 0.009
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 573.75,
+        "share": 0.009
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 180.48,
+        "share": 0.003
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 171.04,
+        "share": 0.003
+      }
+    ]
+  },
+  {
+    "district_code": "11440",
+    "name": "마포구",
+    "snapshot_date": "20260228",
+    "day_total": 278890.56,
+    "night_total": 103792.27,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 210955.95,
+        "share": 0.756
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 47814.66,
+        "share": 0.171
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 13048.71,
+        "share": 0.047
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 5018.88,
+        "share": 0.018
+      },
+      {
+        "purpose_code": 5,
+        "label": "병원",
+        "count": 1672.87,
+        "share": 0.006
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 379.49,
+        "share": 0.001
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 52050.99,
+        "share": 0.501
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 49345.71,
+        "share": 0.475
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 909.28,
+        "share": 0.009
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 757.54,
+        "share": 0.007
+      },
+      {
+        "purpose_code": 5,
+        "label": "병원",
+        "count": 676.81,
+        "share": 0.007
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 51.94,
+        "share": 0.001
+      }
+    ]
+  },
+  {
+    "district_code": "11470",
+    "name": "양천구",
+    "snapshot_date": "20260228",
+    "day_total": 150361.3,
+    "night_total": 77960.08,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 85999.28,
+        "share": 0.572
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 52935.61,
+        "share": 0.352
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 7349.84,
+        "share": 0.049
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 2543.94,
+        "share": 0.017
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 1501.4,
+        "share": 0.01
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 31.23,
+        "share": 0.0
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 56509.09,
+        "share": 0.725
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 20238.65,
+        "share": 0.26
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 593.78,
+        "share": 0.008
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 396.83,
+        "share": 0.005
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 221.73,
+        "share": 0.003
+      }
+    ]
+  },
+  {
+    "district_code": "11500",
+    "name": "강서구",
+    "snapshot_date": "20260228",
+    "day_total": 250611.5,
+    "night_total": 111648.13,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 159720.52,
+        "share": 0.637
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 66406.94,
+        "share": 0.265
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 12325.73,
+        "share": 0.049
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 10822.12,
+        "share": 0.043
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 1336.19,
+        "share": 0.005
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 73311.24,
+        "share": 0.657
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 36208.77,
+        "share": 0.324
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 1070.9,
+        "share": 0.01
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 919.55,
+        "share": 0.008
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 137.67,
+        "share": 0.001
+      }
+    ]
+  },
+  {
+    "district_code": "11530",
+    "name": "구로구",
+    "snapshot_date": "20260228",
+    "day_total": 155908.34,
+    "night_total": 71379.96,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 98923.15,
+        "share": 0.634
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 46023.31,
+        "share": 0.295
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 8665.37,
+        "share": 0.056
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 1128.43,
+        "share": 0.007
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 817.26,
+        "share": 0.005
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 350.82,
+        "share": 0.002
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 48624.16,
+        "share": 0.681
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 21842.07,
+        "share": 0.306
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 663.49,
+        "share": 0.009
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 142.92,
+        "share": 0.002
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 99.09,
+        "share": 0.001
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 8.23,
+        "share": 0.0
+      }
+    ]
+  },
+  {
+    "district_code": "11545",
+    "name": "금천구",
+    "snapshot_date": "20260228",
+    "day_total": 77855.23,
+    "night_total": 39683.95,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 47080.17,
+        "share": 0.605
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 24485.37,
+        "share": 0.314
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 5977.73,
+        "share": 0.077
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 311.96,
+        "share": 0.004
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 27325.72,
+        "share": 0.689
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 11957.34,
+        "share": 0.301
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 366.15,
+        "share": 0.009
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 34.74,
+        "share": 0.001
+      }
+    ]
+  },
+  {
+    "district_code": "11560",
+    "name": "영등포구",
+    "snapshot_date": "20260228",
+    "day_total": 248861.42,
+    "night_total": 85200.86,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 179147.24,
+        "share": 0.72
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 46328.22,
+        "share": 0.186
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 13617.98,
+        "share": 0.055
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 8919.75,
+        "share": 0.036
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 848.23,
+        "share": 0.003
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 50096.26,
+        "share": 0.588
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 32981.34,
+        "share": 0.387
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 1138.24,
+        "share": 0.013
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 845.62,
+        "share": 0.01
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 139.4,
+        "share": 0.002
+      }
+    ]
+  },
+  {
+    "district_code": "11590",
+    "name": "동작구",
+    "snapshot_date": "20260228",
+    "day_total": 145851.9,
+    "night_total": 76983.23,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 87376.88,
+        "share": 0.599
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 47592.39,
+        "share": 0.326
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 7582.0,
+        "share": 0.052
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 2110.07,
+        "share": 0.014
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 1102.22,
+        "share": 0.008
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 88.34,
+        "share": 0.001
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 53920.23,
+        "share": 0.7
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 21806.33,
+        "share": 0.283
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 648.73,
+        "share": 0.008
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 332.48,
+        "share": 0.004
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 233.07,
+        "share": 0.003
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 42.39,
+        "share": 0.001
+      }
+    ]
+  },
+  {
+    "district_code": "11620",
+    "name": "관악구",
+    "snapshot_date": "20260228",
+    "day_total": 169634.72,
+    "night_total": 96566.49,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 105819.66,
+        "share": 0.624
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 51801.97,
+        "share": 0.305
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 8662.03,
+        "share": 0.051
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 3001.74,
+        "share": 0.018
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 349.32,
+        "share": 0.002
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 66030.6,
+        "share": 0.684
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 29613.14,
+        "share": 0.307
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 624.82,
+        "share": 0.006
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 294.9,
+        "share": 0.003
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 3.03,
+        "share": 0.0
+      }
+    ]
+  },
+  {
+    "district_code": "11650",
+    "name": "서초구",
+    "snapshot_date": "20260228",
+    "day_total": 299518.43,
+    "night_total": 101290.46,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 210485.45,
+        "share": 0.703
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 60188.13,
+        "share": 0.201
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 15379.41,
+        "share": 0.051
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 10547.91,
+        "share": 0.035
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 2037.24,
+        "share": 0.007
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 880.29,
+        "share": 0.003
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 63275.64,
+        "share": 0.625
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 36370.77,
+        "share": 0.359
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 847.75,
+        "share": 0.008
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 509.52,
+        "share": 0.005
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 226.95,
+        "share": 0.002
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 59.83,
+        "share": 0.001
+      }
+    ]
+  },
+  {
+    "district_code": "11680",
+    "name": "강남구",
+    "snapshot_date": "20260228",
+    "day_total": 432565.27,
+    "night_total": 144910.1,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 316786.42,
+        "share": 0.732
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 79230.8,
+        "share": 0.183
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 25756.63,
+        "share": 0.06
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 5265.55,
+        "share": 0.012
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 4383.3,
+        "share": 0.01
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 769.29,
+        "share": 0.002
+      },
+      {
+        "purpose_code": 5,
+        "label": "병원",
+        "count": 373.28,
+        "share": 0.001
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 85264.25,
+        "share": 0.588
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 57463.59,
+        "share": 0.397
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 1508.51,
+        "share": 0.01
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 365.13,
+        "share": 0.003
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 188.92,
+        "share": 0.001
+      },
+      {
+        "purpose_code": 5,
+        "label": "병원",
+        "count": 64.02,
+        "share": 0.0
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 55.68,
+        "share": 0.0
+      }
+    ]
+  },
+  {
+    "district_code": "11710",
+    "name": "송파구",
+    "snapshot_date": "20260228",
+    "day_total": 371700.88,
+    "night_total": 155602.36,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 243244.69,
+        "share": 0.654
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 90647.99,
+        "share": 0.244
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 17182.56,
+        "share": 0.046
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 13843.44,
+        "share": 0.037
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 2971.72,
+        "share": 0.008
+      },
+      {
+        "purpose_code": 5,
+        "label": "병원",
+        "count": 2669.35,
+        "share": 0.007
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 1141.13,
+        "share": 0.003
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 96034.03,
+        "share": 0.617
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 56019.34,
+        "share": 0.36
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 1259.5,
+        "share": 0.008
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 840.25,
+        "share": 0.005
+      },
+      {
+        "purpose_code": 5,
+        "label": "병원",
+        "count": 735.6,
+        "share": 0.005
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 485.46,
+        "share": 0.003
+      },
+      {
+        "purpose_code": 6,
+        "label": "귀가",
+        "count": 228.18,
+        "share": 0.001
+      }
+    ]
+  },
+  {
+    "district_code": "11740",
+    "name": "강동구",
+    "snapshot_date": "20260228",
+    "day_total": 220720.74,
+    "night_total": 110753.34,
+    "day_purposes": [
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 130785.58,
+        "share": 0.593
+      },
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 73535.17,
+        "share": 0.333
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 10470.94,
+        "share": 0.047
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 4107.9,
+        "share": 0.019
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 1821.15,
+        "share": 0.008
+      }
+    ],
+    "night_purposes": [
+      {
+        "purpose_code": 3,
+        "label": "쇼핑",
+        "count": 78050.16,
+        "share": 0.705
+      },
+      {
+        "purpose_code": 7,
+        "label": "기타",
+        "count": 31435.28,
+        "share": 0.284
+      },
+      {
+        "purpose_code": 1,
+        "label": "출근",
+        "count": 973.87,
+        "share": 0.009
+      },
+      {
+        "purpose_code": 2,
+        "label": "등교",
+        "count": 214.22,
+        "share": 0.002
+      },
+      {
+        "purpose_code": 4,
+        "label": "관광",
+        "count": 79.81,
+        "share": 0.001
+      }
+    ]
+  }
+]
